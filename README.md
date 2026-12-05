@@ -105,11 +105,9 @@ love_plot(sdf)
 fit$neff
 ```
 
-## Simulation code
+## Analysis code for the paper
 
-Full simulation scripts used to benchmark methods (S1/S2/S3 scenarios,
-N = 200/500/1000) are in `inst/simulation/`. See
-`inst/simulation/README.md` for instructions.
+Scripts for the revised manuscript (simulations, real-data analyses, tables and figures) are in revision_R1/; see revision_R1/README.md. The scripts in inst/simulation/ are those of the original submission, kept for reference only; they contain errors corrected in the revision.
 
 ## Citation
 
