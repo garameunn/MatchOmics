@@ -54,7 +54,6 @@ the final specification is selected in `revC_final.R`. Set the environment varia
 
 `16_make_figures_tables_v3.R` (Figures 1, 3, Supplementary Figures 2-3, Tables 2-5),
 `57_fig2_original_methods.R` (Figure 2), `45_sfig5_cs_T1.R` (Supplementary Figure 4),
-`20b_fig2_matchomics_pair.R` (earlier version of Figure 2, with matching without a caliper),
 `18_renumber_stables_citation_order.R`, `19_stable11_excluded_markers.R`, `20_fig2_S1S2.R` and `21_stable_readable_headers.R`
 (supplementary tables),
 `44_stables_R3.py`, `53_stable9_byN.py`, `56_add_m2_counts.py` and `59_stables56_scen4.py` (Supplementary Tables 5, 6, 9, 10 and final numbering 1-16). Run from the project root after the summaries above.
