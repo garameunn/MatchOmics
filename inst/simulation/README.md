@@ -1,3 +1,6 @@
+# Superseded. 
+These are the scripts of the original submission, kept for transparency. They contain errors identified during peer review and corrected in revision_R1/ (the constant term of the quadratic used to set h², and the marker effect recomputed in the matched sample); the relative-bias analysis (05_*) was removed from the paper. Use revision_R1/simulation/ to reproduce the revised results.
+
 # Simulation scripts
 
 These scripts reproduce the Type I error, power, and bias simulations of the
