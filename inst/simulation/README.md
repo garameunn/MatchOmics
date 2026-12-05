@@ -1,7 +1,7 @@
 # Simulation scripts
 
-These scripts reproduce the Type I error, power, and bias simulations reported
-in the MatchOmics paper. They were developed for a Linux cluster (R 4.4) but
+These scripts reproduce the Type I error, power, and bias simulations of the
+original submission of the MatchOmics paper. They were developed for a Linux cluster (R 4.4) but
 can be adapted to any environment with sufficient memory.
 
 ## ⚠️ S3 scenario: use the `*_S3fix_*` scripts only
@@ -17,7 +17,7 @@ The `two_round_match()` matching algorithm itself is identical in both
 versions and was never affected — this was purely a synthetic-data-generation
 bug in the S3 benchmark scenario.
 
-- **S1 / S2 results**: use the original (non-`S3fix`) scripts — unaffected, valid as-is.
+- **S1 / S2**: original (non-`S3fix`) scripts.
 - **S3 results**: use the `*_S3fix_*` scripts exclusively (`02_simulation_generator_S3fix.R`,
   `03_Type1Error_S3fix_server.R`, `04_Power_S3fix_server.R`,
   `05_Bias_EffectSize_S3fix_server.R`). Discard any S3 output from the

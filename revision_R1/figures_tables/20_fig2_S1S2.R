@@ -3,7 +3,7 @@
 ##  Figure 2      : N = 1,000, rows = Scenario 1 / 2, columns = all taxa / top 20
 ##  Suppl. Fig. 4 : the same for N = 200, 500 and 1,000 (former SFig 4 was deleted, R3-5)
 ##  Suppl. Tables 5-6 : Scenario 2 rows added below Scenario 1 (top 20 taxa)
-##  Inputs : 결과파일_20260517/v3_summary/summary_v3_long.csv (as in 16_make_figures_tables_v3.R)
+##  Inputs : results/v3_summary/summary_v3_long.csv (as in 16_make_figures_tables_v3.R)
 ##           manuscript/Tables_rev/STables_final.xlsx (from 18 and 19)
 ##  Outputs: manuscript/Figures_rev/Fig2_S1S2.png, SFig4_S1S2.png (Fig2.png is kept)
 ##           manuscript/Tables_rev/STables_final.xlsx, sheets "STable 5" and "STable 6" replaced
@@ -18,8 +18,8 @@ suppressPackageStartupMessages({ library(dplyr); library(tidyr); library(ggplot2
 CS <- "ind"   # working correlation of the GEE curves, as in 16_make_figures_tables_v3.R
 fig_out <- "manuscript/Figures_rev"
 book <- "manuscript/Tables_rev/STables_final.xlsx"
-allm <- read.csv("결과파일_20260517/v3_summary/summary_v3_long.csv", check.names = FALSE)
-lb   <- read.csv("결과파일_20260517/v3_summary/summary_v3b_long.csv", check.names = FALSE)
+allm <- read.csv("results/v3_summary/summary_v3_long.csv", check.names = FALSE)
+lb   <- read.csv("results/v3_summary/summary_v3b_long.csv", check.names = FALSE)
 allm <- bind_rows(allm, filter(lb, method %in% c("IPW_DR", "OW_DR")))
 
 ## ── figures ───────────────────────────────────────────────────

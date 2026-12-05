@@ -14,7 +14,7 @@ suppressPackageStartupMessages({ library(dplyr); library(ggplot2) })
 
 CS <- "ind"   # working correlation of the GEE curves, as in 16_make_figures_tables_v3.R
 fig_out <- "manuscript/Figures_rev"
-allm <- read.csv("결과파일_20260517/v3_summary/summary_v3_long.csv", check.names = FALSE)
+allm <- read.csv("results/v3_summary/summary_v3_long.csv", check.names = FALSE)
 
 m_cs <- function(x) paste0(x, "_", CS)
 f2_m   <- c(m_cs("wrep_cal0.3"), m_cs("wrep_nocal"), "LR_PSspline", "LR_PS")

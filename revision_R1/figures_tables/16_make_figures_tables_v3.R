@@ -4,10 +4,10 @@
 ##    & "C:\R\R-4.3.1\bin\Rscript.exe" code\16_make_figures_tables_v3.R
 ##
 ##  Inputs
-##    결과파일_20260517/v3_summary/summary_v3_long.csv, summary_v3b_long.csv  (10/11_summarize, 10/26)
-##    결과파일_20260517/v3_summary/t1_alpha_v3.csv, hseries_adjpw_v3.csv,
+##    results/v3_summary/summary_v3_long.csv, summary_v3b_long.csv  (10/11_summarize, 10/26)
+##    results/v3_summary/t1_alpha_v3.csv, hseries_adjpw_v3.csv,
 ##                                matched_size_v3.csv                     (15_extract_fig_data_v3.R)
-##    결과파일_20260517/realdata/revision/C_final/*                          (real data, option C)
+##    results/realdata/revision/C_final/*                          (real data, option C)
 ##  Outputs (new folders; nothing existing is overwritten)
 ##    manuscript/Figures_rev/  Fig1.png Fig2.png Fig3.png SFig2.png SFig3.png
 ##    NOTE (2026-10-29): the final Figure 2 (Scenarios 1 and 2) and Suppl. Figure 4 come from
@@ -21,8 +21,8 @@ suppressPackageStartupMessages({ library(dplyr); library(tidyr); library(ggplot2
 CS <- "ind"   # working correlation of the GEE curves in the figures ("ind" or "ex");
               # tables always list both (INDW/EXW rows). ind and ex differ by <= 0.004.
 
-sum_dir <- "결과파일_20260517/v3_summary"
-rd_dir  <- "결과파일_20260517/realdata/revision/C_final"
+sum_dir <- "results/v3_summary"
+rd_dir  <- "results/realdata/revision/C_final"
 fig_out <- "manuscript/Figures_rev"; tab_out <- "manuscript/Tables_rev"
 dir.create(fig_out, showWarnings = FALSE, recursive = TRUE)
 dir.create(tab_out, showWarnings = FALSE, recursive = TRUE)

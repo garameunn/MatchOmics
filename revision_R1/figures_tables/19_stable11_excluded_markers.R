@@ -1,7 +1,7 @@
 ## ============================================================
 ##  19_stable11_excluded_markers.R — Supplementary Table 11 = all markers
 ##  excluded by the weighted post-matching balance criterion (decided 2026-10-29)
-##  Input : 결과파일_20260517/realdata/revision/C_final/C_all_markers.csv
+##  Input : results/realdata/revision/C_final/C_all_markers.csv
 ##          manuscript/Tables_rev/STables_final.xlsx (from 18_renumber_stables_citation_order.R)
 ##  Output: manuscript/Tables_rev/STables_final.xlsx, sheet "STable 11" replaced
 ##          (previous workbook kept as STables_final_before_STable11.xlsx)
@@ -9,7 +9,7 @@
 ##    & "C:\R\R-4.3.1\bin\Rscript.exe" code\19_stable11_excluded_markers.R
 ## ============================================================
 suppressPackageStartupMessages(library(openxlsx))
-src  <- "결과파일_20260517/realdata/revision/C_final/C_all_markers.csv"
+src  <- "results/realdata/revision/C_final/C_all_markers.csv"
 book <- "manuscript/Tables_rev/STables_final.xlsx"
 file.copy(book, "manuscript/Tables_rev/STables_final_before_STable11.xlsx", overwrite = TRUE)
 

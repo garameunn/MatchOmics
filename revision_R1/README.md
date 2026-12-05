@@ -21,7 +21,18 @@ access is subject to the original studies' data-use agreements.
 | `12_diag_S3_ex.R` | diagnostic run for the exchangeable working correlation under Scenario 3 |
 | `15_extract_fig_data_v3.R` | data for Figure 1 and Supplementary Figures 2-3 |
 
+**Scenario 4** (confounder = product of the standardized Shannon and Simpson indices) is labelled `S5` in the scripts.
+
+| Script | Purpose |
+|---|---|
+| `02_generator_v4.R`, `08_Sim_v4_server.R` | Scenario 4 at N = 200/500/1,000 (type-1 error and power) |
+| `36_Sim_v6_server.R` | Scenario 4 with the confounder explaining 20%, 30% and 50% of the liability variance (`--cs 0.2,0.3,0.5`) |
+| `23_summarize_v4.R`, `47_summarize_S5_N.R`, `43_summarize_S5_cs_curve_ind.R`, `52_summarize_S5_cs_T1_byN.R` | summaries for Supplementary Tables 9-10 and Supplementary Figure 4 |
+
 Set `base_dir` at the top of each script to the project folder (`code/`, `data/`, `results/`).
+The summary, figure and table scripts read and write the local folder `results/`
+(`v3_summary/`, `v4_raw/`, `v4_summary/`, `v6_summary/`, `realdata/`): the summary scripts in `simulation/`
+are run from `code/`, and the scripts in `figures_tables/` from the project root.
 
 ## real_data/
 
@@ -42,9 +53,11 @@ the final specification is selected in `revC_final.R`. Set the environment varia
 ## figures_tables/
 
 `16_make_figures_tables_v3.R` (Figures 1, 3, Supplementary Figures 2-3, Tables 2-5),
-`20b_fig2_matchomics_pair.R` (Figure 2 and Supplementary Figure 4),
+`57_fig2_original_methods.R` (Figure 2), `45_sfig5_cs_T1.R` (Supplementary Figure 4),
+`20b_fig2_matchomics_pair.R` (earlier version of Figure 2, with matching without a caliper),
 `18_renumber_stables_citation_order.R`, `19_stable11_excluded_markers.R`, `20_fig2_S1S2.R` and `21_stable_readable_headers.R`
-(Supplementary Tables 1-14). Run from the project root after the summaries above.
+(supplementary tables),
+`44_stables_R3.py`, `53_stable9_byN.py`, `56_add_m2_counts.py` and `59_stables56_scen4.py` (Supplementary Tables 5, 6, 9, 10 and final numbering 1-16). Run from the project root after the summaries above.
 
 ## Software
 

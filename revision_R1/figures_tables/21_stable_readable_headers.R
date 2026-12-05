@@ -4,7 +4,7 @@
 ##  The earlier sheets showed code variable names (e.g. n_raw_p05, wrep_cal0.3) and
 ##  p-values rounded to 3 decimals (p < 0.001 printed as 0). Content is unchanged;
 ##  sheets are rebuilt from the real-data result files.
-##  Inputs : 결과파일_20260517/realdata/revision/C_final/
+##  Inputs : results/realdata/revision/C_final/
 ##             STable_order_sensitivity_C.csv, C_sig_counts_raw_vs_fdr.csv,
 ##             rev04_cutoff_concordant26_C.csv, STable6_C.csv, C_caliper_samplesize_summary.csv
 ##           manuscript/Tables_rev/STables_final.xlsx
@@ -14,7 +14,7 @@
 ##    & "C:\R\R-4.3.1\bin\Rscript.exe" code\21_stable_readable_headers.R
 ## ============================================================
 suppressPackageStartupMessages(library(openxlsx))
-rd   <- "결과파일_20260517/realdata/revision/C_final"
+rd   <- "results/realdata/revision/C_final"
 book <- "manuscript/Tables_rev/STables_final.xlsx"
 file.copy(book, "manuscript/Tables_rev/STables_final_before_headers.xlsx", overwrite = TRUE)
 rcsv <- function(f) read.csv(file.path(rd, f), check.names = FALSE, stringsAsFactors = FALSE)
